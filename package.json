@@ -1,0 +1,10 @@
+{
+  "name": "bounty-telegram-alerts",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "bun run index.ts"
+  },
+  "dependencies": {
+    "grammy": "^1.21.0"
+  }
+}
